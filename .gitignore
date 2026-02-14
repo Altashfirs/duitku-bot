@@ -1,0 +1,59 @@
+# dependencies
+node_modules
+
+# output
+out
+dist
+*.tgz
+
+# database & runtime data
+data/
+
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# drizzle
+drizzle/meta
+
+# IntelliJ based IDEs
+.idea
+
+# VS Code
+.vscode
+
+# Finder (MacOS) folder config
+.DS_Store
+
+# Bun
+bun.lock
+
+# Tesseract (removed)
+*.traineddata
+
+# Bot output logs
+bot_output.log
+
+# Sisyphus orchestration
+.sisyphus/
+
+# npm
+package-lock.json
